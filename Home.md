@@ -6,6 +6,9 @@ http://simonececcarelli.altervista.org/Mosquitos/index.html
 * D3.js
 * SVG
 * Bezier Curves: mosquitos are drawn using Bezier Curves
+
+<br>
+
 ![chadè](http://simonececcarelli.altervista.org/Mosquitos/images/simpleMosquito.png)
 
 <br>
