@@ -1,9 +1,9 @@
 This is a simple game in which you have to kill the mosquitoes that move on the screen.
-## **Try it**:
+## **Try It**:
 http://simonececcarelli.altervista.org/Mosquitos/index.html
 ### Technologies & Tools: 
-* Javascript
-* D3.js
+* JavaScript
+* D3.JS
 * SVG
 * Bezier Curves: mosquitos are drawn using Bezier Curves
 
