@@ -1,6 +1,6 @@
 This is a simple game in which you have to kill the mosquitoes that move on the screen.
 ## **Try It**:
-http://simonececcarelli.altervista.org/Mosquitos/index.html
+https://simcecca.github.io/InformationVisualization/
 ### Technologies & Tools: 
 * JavaScript
 * D3.JS
